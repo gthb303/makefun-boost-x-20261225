@@ -28,3 +28,5 @@ console.log(`delivered ${posts.length} entered post(s) to ${outputFile}`);
 console.log('christmas edition: four hourly quote posts');
 console.log('each pool post liked before quoting');
 console.log('play codes rechecked before every post');
+
+console.log('round 8 disqualified, round 9 keeps its own words');
